@@ -1,0 +1,19 @@
+{
+  "name": "backend_project_docs",
+  "version": "1.0.0",
+  "description": "Le dossier backend de l'application de project docs.",
+  "keywords": [
+    "start-up"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "gitlab"
+  },
+  "license": "UNLICENSED",
+  "author": "API Business Technology_Pierre Richard Saint Louis",
+  "type": "module",
+  "main": "server_API",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
